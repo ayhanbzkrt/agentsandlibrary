@@ -1,0 +1,4 @@
+PASS: 14 SHA-256; 19 istatistik, 20 kanıt, 25 görev, 50 ölçüm.
+A_genel: 19/25 (76%)
+B_yonlendirmeli: 22/25 (88%)
+PASS: kayıt bağlantıları, görev bazlı metrikler, özetler ve yüzde puan farkları. Dış kaynakların içerik doğruluğu bu testin kapsamı dışındadır.
